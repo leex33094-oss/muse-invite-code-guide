@@ -11,6 +11,7 @@
 Redeem within 48 hours of joining Muse and both sides get 1 billion tokens. App: Settings > Redeem referral code. Web: Settings > General > Usage > Redeem invite code. Enter 4QXX70 and confirm. Opening the join link alone does not redeem the code.
 
 披露：这是仓库主本人的邀请码，兑换成功时仓库主也会获得奖励，属于互惠分享。邀请码完全免费，请勿付费购买，不要向任何人提供密码或验证码。兑换成功欢迎开 Issue 留言更新剩余次数，谢谢互助！
+
 ---
 
 ## 繁體中文
